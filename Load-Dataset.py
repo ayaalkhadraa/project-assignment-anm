@@ -77,7 +77,7 @@ def combine_datasets(gpr_data,daily_bitcoin_data):
 
 if __name__ =="__main__":
     gpr_data = read_GPR()
-    #read_bit_convert()
+    # read_bit_convert()
     daily_bitcoin_data=read_daily_bitcoin()
 
 
