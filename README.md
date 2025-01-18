@@ -16,7 +16,7 @@ Ein hybrides Modell aus LSTM (Long Short-Term Memory) und Attention-Mechanismus 
 das Dropout-Schichten und spezifische Aktivierungsfunktionen verwendet.
 Dieses kombinierte Modell ermöglicht es, sowohl langfristige Abhängigkeiten in den Zeitreihendaten zu erfassen 
 als auch relevante Informationen gezielt zu gewichten.
-Das Modell nimmt als Input die Merkmale der vergangenen L Jahre und prognostiziert als Output den Markt- bzw. Wert für das gewählte Datum.
+Das Modell nimmt als Input die Merkmale der vergangenen L Tage  und prognostiziert als Output den Markt- bzw. Wert für das gewählte Datum.
 Das Training erfolgt unter Verwendung des Mean Squared Error (MSE) als Verlustfunktion, wobei der R2-Score zur Bewertung der Modell Leistung herangezogen wird.
 Abschließend wird das Modell zur Vorhersage mit dem Testdatensatz eingesetzt.
 Diese Studie liefert nicht nur Einblicke in die Wechselwirkungen zwischen politischen Ereignissen und Kryptowährung Kursen, 
