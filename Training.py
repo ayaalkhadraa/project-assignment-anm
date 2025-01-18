@@ -148,6 +148,9 @@ if __name__ == "__main__":
     y_train, y_test = y[:train_size], y[train_size:]
     days_train, days_test = days[:train_size], days[train_size:]
 
+    print("Trainingszeitraum:", days_train[0], "bis", days_train[-1])
+    print("Testzeitraum:", days_test[0], "bis", days_test[-1])
+
     train_dataset = TimeSeriesDataset(X_train, y_train)
     test_dataset = TimeSeriesDataset(X_test, y_test)
 
