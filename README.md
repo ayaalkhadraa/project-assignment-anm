@@ -5,8 +5,6 @@ Der Einfluss  politischer Ereignisse auf Kryptowährungen und die Vorhersage des
 
 Mitglieder:
 Aya  Alkhadra’a  s0590275
-Nouran Alhabash s0592501
-Mojeeb Al-Hazmi  s0588473 
 
 Die Beschreibung :
 untersucht den Einfluss politischer Ereignisse auf Kryptowährungen und entwickelt ein fortschrittliches Modell zur Vorhersage des Bitcoin-Preises. 
